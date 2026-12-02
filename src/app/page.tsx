@@ -5,8 +5,8 @@ import { Container } from "@/components/Container";
 import { sections } from "@/data/site";
 
 const latestPublication = {
-  label: "Lire notre premier communiqué",
-  href: "/documents/alice-communique-45e-session.pdf",
+  label: "Lire le discours de présentation",
+  href: "/documents/alice-discours-presentation-groupe-2026-10-12.pdf",
 };
 
 export default function HomePage() {
