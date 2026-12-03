@@ -39,8 +39,8 @@ export default function HomePage() {
               </a>
             </div>
             <Image
-              src="/images/hero-afe-45e.jpg"
-              alt="Photo des élus de l'Assemblée des Français de l'étranger lors de la 45e session, octobre 2026"
+              src="/images/hero-groupe.jpg"
+              alt="Photo de groupe des membres d'ALICE"
               width={1417}
               height={757}
               priority
