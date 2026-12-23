@@ -5,7 +5,7 @@ import {
 } from "./contact-validation";
 
 export const CONTACT_FROM = "ALICE <contact@alice-fde.org>";
-export const CONTACT_TO = "c.jouin@assemblee-afe.fr";
+export const CONTACT_TO = "alice@assemblee-afe.fr";
 
 export type ContactStatus = { status: "sent" } | { status: "error" };
 
